@@ -1,0 +1,152 @@
+[
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something isn't working"
+  },
+  {
+    "name": "enhancement",
+    "color": "a2eeef",
+    "description": "New feature or request"
+  },
+  {
+    "name": "documentation",
+    "color": "0075ca",
+    "description": "Improvements or additions to documentation"
+  },
+  {
+    "name": "refactor",
+    "color": "7057ff",
+    "description": "Restructure code without changing behavior"
+  },
+  {
+    "name": "performance",
+    "color": "1d76db",
+    "description": "Improve speed or resource efficiency"
+  },
+  {
+    "name": "testing",
+    "color": "bfdadc",
+    "description": "Add or improve tests and validation"
+  },
+  {
+    "name": "chore",
+    "color": "cfd3d7",
+    "description": "Maintenance, tooling or housekeeping"
+  },
+  {
+    "name": "dependencies",
+    "color": "0366d6",
+    "description": "Dependency updates or maintenance"
+  },
+  {
+    "name": "question",
+    "color": "d876e3",
+    "description": "Further information is requested"
+  },
+  {
+    "name": "security",
+    "color": "b60205",
+    "description": "Security or vulnerability remediation"
+  },
+  {
+    "name": "accessibility",
+    "color": "f143ab",
+    "description": "Barrier affecting people with disabilities"
+  },
+  {
+    "name": "breaking change",
+    "color": "e9d5ff",
+    "description": "Requires migration or incompatible changes"
+  },
+  {
+    "name": "priority: critical",
+    "color": "b60205",
+    "description": "Immediate action for severe impact"
+  },
+  {
+    "name": "priority: high",
+    "color": "d93f0b",
+    "description": "Time-sensitive or significant impact"
+  },
+  {
+    "name": "priority: medium",
+    "color": "fbca04",
+    "description": "Important but not urgent"
+  },
+  {
+    "name": "priority: low",
+    "color": "0e8a16",
+    "description": "Deferrable or minor impact"
+  },
+  {
+    "name": "area: frontend",
+    "color": "c5def5",
+    "description": "User interface or client code"
+  },
+  {
+    "name": "area: backend",
+    "color": "c5def5",
+    "description": "Server logic or API"
+  },
+  {
+    "name": "area: infrastructure",
+    "color": "c5def5",
+    "description": "Deployment or infrastructure"
+  },
+  {
+    "name": "area: authentication",
+    "color": "c5def5",
+    "description": "Identity, authentication or authorization"
+  },
+  {
+    "name": "area: database",
+    "color": "c5def5",
+    "description": "Data storage or migrations"
+  },
+  {
+    "name": "area: ci/cd",
+    "color": "c5def5",
+    "description": "Continuous integration or delivery"
+  },
+  {
+    "name": "blocked",
+    "color": "e9d5ff",
+    "description": "Cannot proceed until a dependency is resolved"
+  },
+  {
+    "name": "needs discussion",
+    "color": "e9d5ff",
+    "description": "Requires a decision or further discussion"
+  },
+  {
+    "name": "needs reproduction",
+    "color": "e9d5ff",
+    "description": "Requires reproducible steps or evidence"
+  },
+  {
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "description": "This issue or pull request already exists"
+  },
+  {
+    "name": "good first issue",
+    "color": "7057ff",
+    "description": "Good for newcomers"
+  },
+  {
+    "name": "help wanted",
+    "color": "008672",
+    "description": "Extra attention is needed"
+  },
+  {
+    "name": "invalid",
+    "color": "e4e669",
+    "description": "This doesn't seem right"
+  },
+  {
+    "name": "wontfix",
+    "color": "ffffff",
+    "description": "This will not be worked on"
+  }
+]
