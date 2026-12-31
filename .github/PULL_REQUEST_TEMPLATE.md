@@ -1,9 +1,5 @@
-## Summary
-
 <!-- Explain the change and why it is needed. Keep the completed description suitable for a squash commit. -->
 
-## Validation
+<!-- Note any accessibility, security, or verification gaps. -->
 
-<!-- Describe tests or checks performed and the results. Note any accessibility, security, or verification gaps. -->
-
-<!-- Add Closes #N or Refs #N at the end when applicable. Add a BREAKING CHANGE: footer with migration details when needed. -->
+<!-- When relevant, add Closes #N for features, tasks, infrastructure changes and general work. Fixes #N for bugs, defects and security fixes. Refs #N for related work that should not automatically close the issue. Add a BREAKING CHANGE: footer with migration details when needed. -->
